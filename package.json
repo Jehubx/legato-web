@@ -1,0 +1,21 @@
+{
+  "name": "legato-web",
+  "version": "1.1.0",
+  "description": "The official landing page for the Legato PHP Framework, a lightweight and powerful framework for rapid application development.",
+  "main": "index.js",
+  "scripts": {
+    "copy": "copyfiles -u 2 ./node_modules/normalize.css/normalize.css src/css",
+    "serve": "browser-sync src -w",
+    "start": "npm run copy && npm run serve"
+  },
+  "keywords": ["php", "framework", "mvc", "legato", "ixluda-tech"],
+  "author": "iXluda-Tech",
+  "license": "MIT",
+  "devDependencies": {
+    "browser-sync": "^2.24.4",
+    "copyfiles": "^2.0.0"
+  },
+  "dependencies": {
+    "normalize.css": "^8.0.0"
+  }
+}

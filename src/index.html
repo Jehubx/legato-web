@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Legato Framework | Simple & Powerful PHP Framework</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="container flex flex-space-between flex-vertical-center">
+                <div class="nav__brand">
+                    <a class="nav__logo" href="/">Legato</a>
+                </div>
+                <ul class="nav__list ul-reset">
+                    <li class="nav__item">
+                        <a href="http://docs.legatoframework.com/" class="nav__link">Documentation</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="https://devscreencast.com/courses/up-and-running-with-legato-php-mvc-framework" class="nav__link">Tutorials</a>
+                    </li>
+                    <li class="nav__item">
+                        <a class="nav__link nav__link--icon" href="https://github.com/ixluda-tech/legato">
+                            <img class="nav__icon" src="./img/github-logo.svg" alt="Github Logo">
+                            <span>Github</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Rapid PHP Development <br><span class="text-highlight">Simplified.</span></h1>
+
+                <p class="hero__lead">
+                    Legato is a simple yet powerful PHP framework for rapid application development, perfectly suited for small to medium scale apps and APIs.
+                </p>
+
+                <p class="hero__description">
+                    Built on top of industry-standard components from Symfony and Laravel, Legato delivers high performance without the complexity.
+                </p>
+
+                <div class="hero__actions">
+                    <a href="#install" class="button button--primary">Get Started</a>
+                    <a href="http://docs.legatoframework.com/" class="button button--outline">Documentation</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="install">
+            <div class="container">
+                <h2 class="section__title text-center">Quick Installation</h2>
+                <div class="code-block">
+                    <code>composer create-project legato/legato my-app</code>
+                    <button class="code-block__copy" aria-label="Copy code">Copy</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--light">
+            <div class="container">
+                <div class="grid grid--3-col">
+                    <div class="card card--feature">
+                        <h3 class="card__title">Small Footprint</h3>
+                        <p>Legato is lightweight and efficient, ensuring your application remains fast and responsive.</p>
+                    </div>
+                    <div class="card card--feature">
+                        <h3 class="card__title">Developer Friendly</h3>
+                        <p>Focus on building your app, not boilerplate. Intuitive routing, validation, and database tools.</p>
+                    </div>
+                    <div class="card card--feature">
+                        <h3 class="card__title">Zero Config</h3>
+                        <p>Start coding immediately with sensible defaults and nearly zero initial setup required.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">Who is Legato For?</h2>
+                <p>
+                    Legato is for PHP developers who want to build apps instead of coding common things like validation, routing, database manipulation, etc. from scratch. Legato offers a set of well-defined toolkits that take care of those things allowing you to focus on building your app.
+                </p>
+
+                <div class="m-t-40">
+                    <h3 class="section__subtitle">Legato is right for you if:</h3>
+                    <ul class="features-list">
+                        <li>You want a framework with a small footprint.</li>
+                        <li>You want a framework that is easy to use.</li>
+                        <li>You need exceptional performance.</li>
+                        <li>You need broad compatibility with standard hosting.</li>
+                        <li>You want nearly zero configuration.</li>
+                        <li>You prefer simple solutions.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content flex flex-space-between flex-vertical-center">
+                <div class="footer__brand">Legato Framework</div>
+                <div class="footer__copyright">
+                    &copy; 2024 iXluda-Tech. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
